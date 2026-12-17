@@ -22,7 +22,7 @@ jobs:
           cp android_config/values-v28/styles.xml android/app/src/main/res/values-v28/styles.xml
           cp -r android_config/mipmap-* android/app/src/main/res/
           flutter pub get
-          flutter build apk --release
+          flutter build apk --release --target-platform android-arm64
       - uses: actions/upload-artifact@v4
         with:
           name: oled-landscape-clock-apk
