@@ -16,6 +16,7 @@ jobs:
         run: |
           unzip -o oled_landscape_clock.zip
           flutter create --platforms=android .
+          rm -f test/widget_test.dart
           cp android_config/AndroidManifest.xml android/app/src/main/AndroidManifest.xml
           mkdir -p android/app/src/main/res/values android/app/src/main/res/values-v28
           cp android_config/values/styles.xml android/app/src/main/res/values/styles.xml
